@@ -48,11 +48,114 @@ options: early_callback
 options: early_callback_data
 > kwarg, any <br>data for early callback function
 
+<br>
+<br>
 
+```python
+def run()
+```
+Animation handler, set as render callback
+
+Parameters:
+
+none
+
+<br>
+<br>
 
 ```python
 def play(animation_name)
 ```
-Add/initialize an animation
+Start/continues a paused animation
 
 Parameters:
+
+animation_name
+> str <br>name of animation to played
+
+<br>
+<br>
+
+```python
+def pause(animation_name)
+```
+Pauses an animation
+
+Parameters:
+
+animation_name
+> str <br>name of animation to pause
+
+<br>
+<br>
+
+```python
+def remove(animation_name)
+```
+Terminates/stops an animation
+
+Parameters:
+
+animation_name
+> str <br>name of animation to terminate
+
+<br>
+<br>
+
+```python
+def get(*args)
+```
+Returns current animation values as list
+
+Parameters:
+"name"
+> names of animation
+
+"type"
+> animation types
+
+"object"
+> animated items and windows
+
+"startval"
+> start values
+
+"endval"
+> endvalues
+
+"ease"
+> bezier values
+
+"duration"
+> animation durations
+
+"starttime"
+> animation starttimes
+
+"framecounter"
+> frames animation have already progressed
+
+"loop"
+> animation loops
+
+"loopcounter"
+> iteration of animation loops
+
+"callback"
+> callbacks of animation
+
+"callback_data"
+> data for animation callbacks
+
+"early_callback"
+> early callbacks of animation
+
+"early_callback_data"
+> data for animation early callbacks
+
+"isplaying"
+> True when animation is currently running
+
+"ispaused"
+> True when animation is currently paused
+
