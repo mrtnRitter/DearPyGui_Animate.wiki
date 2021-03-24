@@ -106,6 +106,7 @@ def get(*args)
 Returns current animation values as list
 
 Parameters:
+
 "name"
 > names of animation
 
