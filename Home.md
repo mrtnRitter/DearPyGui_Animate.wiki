@@ -1,6 +1,4 @@
-Welcome to the DearPyGui_Animate wiki!
-
-Here **API** will be described.
+**API**
 
 ```python
 def add(type, object, startval, endval, ease, duration, **options)
