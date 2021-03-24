@@ -120,7 +120,7 @@ Parameters:
 > start values
 
 "endval"
-> endvalues
+> end values
 
 "ease"
 > bezier values
@@ -132,7 +132,7 @@ Parameters:
 > animation starttimes
 
 "framecounter"
-> frames animation have already progressed
+> passed frames since animation start
 
 "loop"
 > animation loops
