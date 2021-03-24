@@ -10,32 +10,44 @@ Add/initialize an animation
 Parameters:
 
 type
-str: type of animation: "position", "size", "opacity"
+> str <br>type of animation: "position", "size", "opacity"
+
 object
-str: name of window/item which should receive the animation
+> str <br>name of window/item which should receive the animation
+
 startval
-float (opacitiy only) or list [int,int]: starting value(s) for animation, item will be set to those when animation starts
+> float, list [int,int] <br>starting value(s) for animation, item will be set to those when animation starts, float for opacity only
+
 endval
-float (opacitiy only) or list [int,int]: end value(s) for animation
+> float, list [int,int] <br>end value(s) for animation, float for opacity only
+
 ease
-list[float,float,float,float], parameters for bezier, see https://cubic-bezier.com/
+> list[float,float,float,float] <br>parameters for bezier curve, see https://cubic-bezier.com/
+
 duration
-int, animation duration in frames, 60 = 1 second
-options
-name
-str: name of animation
-timeoffset
-float: delay of animation
-loop
-str: type of loop: "ping-pong", "cycle", "continue"
-callback
-callable, callback function executed after animation
-callback_data
-any, data for callback function
-early_callback
-callable, callback function executed before animation
-early_callback_data
-any, data for early callback function
+> int <br>animation duration in frames, 60 frames is one second
+
+options: name
+> kwarg, str <br>name of animation
+
+options: timeoffset
+> kwarg, float <br>delay of animation in seconds
+
+options: loop
+> kwarg, str <br>type of loop: "ping-pong", "cycle", "continue"
+
+options: callback
+> kwarg, callable <br>callback function executed after animation
+
+options: callback_data
+> kwarg, any <br>data for callback function
+
+options: early_callback
+> kwarg, callable <br>callback function executed before animation
+
+options: early_callback_data
+> kwarg, any <br>data for early callback function
+
 
 
 ```python
